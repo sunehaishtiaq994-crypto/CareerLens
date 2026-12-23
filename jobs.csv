@@ -1,0 +1,16 @@
+id,title,category,skills,experience,minSalary,maxSalary
+1,Data Analyst,IT,Python;SQL;Excel,Entry,80000,120000
+2,Frontend Developer,IT,HTML;CSS;JavaScript;React,Entry,90000,140000
+3,Backend Developer,IT,Python;SQL;Java;API,Mid,150000,220000
+4,Data Scientist,IT,Python;SQL;Machine Learning;Statistics,Senior,250000,350000
+5,HR Executive,HR,Communication;Excel;Recruitment,Entry,60000,90000
+6,Marketing Executive,Marketing,SEO;Communication;Content Writing,Mid,80000,130000
+7,Accountant,Finance,Excel;Accounting;Tally,Mid,100000,150000
+8,UI UX Designer,Design,Figma;UI Design;Photoshop,Entry,90000,130000
+9,Full Stack Developer,IT,JavaScript;React;Node;SQL,Mid,180000,260000
+10,Business Analyst,IT,SQL;Excel;Communication;Power BI,Mid,130000,190000
+11,Content Writer,Marketing,Content Writing;SEO;Communication,Entry,50000,80000
+12,Project Manager,IT,Communication;Agile;Scrum;Excel,Senior,220000,320000
+13,Machine Learning Engineer,IT,Python;Machine Learning;Statistics;SQL,Senior,280000,400000
+14,Digital Marketing Specialist,Marketing,SEO;Google Ads;Content Writing;Analytics,Mid,100000,160000
+15,Finance Analyst,Finance,Excel;SQL;Accounting;Power BI,Mid,120000,180000
